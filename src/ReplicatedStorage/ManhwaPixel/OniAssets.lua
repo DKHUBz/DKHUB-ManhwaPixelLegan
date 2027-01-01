@@ -1,0 +1,48 @@
+-- Path : ReplicatedStorage.ManhwaPixel.OniAssets
+return {
+	["Border"] = "rbxassetid://127706562013987",
+	["Skill0"] = "rbxassetid://91332706832934",
+	["Skill1"] = "rbxassetid://104601827169969",
+	["Ult0"] = "rbxassetid://101149235942401",
+	["Ult1"] = "rbxassetid://90234874107390",
+	["Link_redriver"] = "rbxassetid://106479408388259",
+	["Link_redlight"] = "rbxassetid://124574282269081",
+	["Link_P07"] = "rbxassetid://125251985837473",
+	["Link_P08"] = "rbxassetid://91459641860502",
+	["Link_P10"] = "rbxassetid://98613955715482",
+	["Link_P11"] = "rbxassetid://72186963913530",
+	["Link_P12"] = "rbxassetid://134337552721219",
+	["Link_T01"] = "rbxassetid://124105539509272",
+	["Link_T08"] = "rbxassetid://79813388312942",
+	["Link_T09"] = "rbxassetid://94409839726135",
+	["Link_T10"] = "rbxassetid://92102302198422",
+	["Link_T11"] = "rbxassetid://108067665909348",
+	["Body"] = "rbxassetid://127196318416198",
+	["Portrait"] = "rbxassetid://91915170520488",
+	["Poses"] = "rbxassetid://83962737149294",
+	["Audio"] = "rbxassetid://71937239331150",
+	["Aid_redriver"] = "rbxassetid://84994853467688",
+	["Aid_redlight"] = "rbxassetid://110071044060613",
+	["Aid_P07"] = "rbxassetid://123329234879196",
+	["Aid_P08"] = "rbxassetid://74824935642243",
+	["Aid_P10"] = "rbxassetid://84406061272459",
+	["Aid_P11"] = "rbxassetid://136275295463273",
+	["Aid_P12"] = "rbxassetid://133490808939045",
+	["Aid_T01"] = "rbxassetid://78569319436754",
+	["Aid_T08"] = "rbxassetid://114575023365674",
+	["Aid_T09"] = "rbxassetid://133365013786598",
+	["Aid_T10"] = "rbxassetid://102116647617707",
+	["Aid_T11"] = "rbxassetid://121303269175137",
+	["Aura"] = {
+		"rbxassetid://140046401378308",
+		"rbxassetid://137873404483224",
+		"rbxassetid://90964818506370",
+		"rbxassetid://105240377255840"
+	},
+	["BorderBig"] = {
+		"rbxassetid://132284941723305",
+		"rbxassetid://96022540119563",
+		"rbxassetid://129086403421238",
+		"rbxassetid://102568993658098"
+	}
+}

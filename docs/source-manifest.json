@@ -1,0 +1,2282 @@
+{
+ "source_folder": "https://drive.google.com/drive/folders/1ZO7sIjiCUcLz9XVYZGhNLqAUJj78ytMi",
+ "modules": [
+   {
+      "path": "src/Players/LocalPlayer/PlayerScripts/RbxCharacterSounds/AtomicBinding.lua",
+      "source": "AtomicBinding.lua",
+      "copies": 2
+   },
+   {
+     "path": "src/ReplicatedStorage/JinwooPrototype/Config.lua",
+      "source": "Config.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/JinwooPrototype/Demo.lua",
+      "source": "Demo.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/JinwooPrototype/FXCatalog.lua",
+      "source": "FXCatalog.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/JinwooPrototype/GameAudio.lua",
+      "source": "GameAudio.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/JinwooPrototype/GameHUD.lua",
+      "source": "GameHUD.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/JinwooPrototype/ModeCatalog.lua",
+      "source": "ModeCatalog.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/JinwooPrototype/PixelIcons.lua",
+      "source": "PixelIcons.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/JinwooPrototype/PixelVFX.lua",
+      "source": "PixelVFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/JinwooPrototype/SheetFX.lua",
+      "source": "SheetFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/JinwooPrototype/SoundCues.lua",
+      "source": "SoundCues.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/JinwooPrototype/SpriteAnimator.lua",
+      "source": "SpriteAnimator.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/AppearanceCatalog.lua",
+      "source": "AppearanceCatalog.lua",
+      "copies": 2
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/AscentFX.lua",
+      "source": "AscentFX.lua",
+      "copies": 2
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/AscentFrames.lua",
+      "source": "AscentFrames.lua",
+      "copies": 2
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/AuctionBook.lua",
+      "source": "AuctionBook.lua",
+      "copies": 2
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/AuctionMenus.lua",
+      "source": "AuctionMenus.lua",
+      "copies": 2
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/AuctionServer.lua",
+      "source": "AuctionServer.lua",
+      "copies": 2
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/AuthoredFX.lua",
+      "source": "AuthoredFX.lua",
+      "copies": 2
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/AutoGear.lua",
+      "source": "AutoGear.lua",
+      "copies": 2
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/AutoSalvageView.lua",
+      "source": "AutoSalvageView.lua",
+      "copies": 2
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/AwakeCastFX.lua",
+      "source": "AwakeCastFX.lua",
+      "copies": 2
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/AwakeField.lua",
+      "source": "AwakeField.lua",
+      "copies": 2
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/AwakeFieldFrames.lua",
+      "source": "AwakeFieldFrames.lua",
+      "copies": 2
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/AwakeFinisherArt.lua",
+      "source": "AwakeFinisherArt.lua",
+      "copies": 2
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/AwakePowerArt.lua",
+      "source": "AwakePowerArt.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/AwakeRoster.lua",
+      "source": "AwakeRoster.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/AwakeSoundBank.lua",
+      "source": "AwakeSoundBank.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/AwakenReveal.lua",
+      "source": "AwakenReveal.lua",
+      "copies": 2
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/AwayResume.lua",
+      "source": "AwayResume.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/BadgeCrops.lua",
+      "source": "BadgeCrops.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/BattleAnnouncements.lua",
+      "source": "BattleAnnouncements.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/BattleEngine.lua",
+      "source": "BattleEngine.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/BattleHUD.lua",
+      "source": "BattleHUD.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/BattleStatsView.lua",
+      "source": "BattleStatsView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/BattleStream.lua",
+      "source": "BattleStream.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/BlueGemReward.lua",
+      "source": "BlueGemReward.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/BossAct.lua",
+      "source": "BossAct.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/BossDropPreview.lua",
+      "source": "BossDropPreview.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/BossFX.lua",
+      "source": "BossFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/BossLanguage.lua",
+      "source": "BossLanguage.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/BossLootView.lua",
+      "source": "BossLootView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/BossMechanics.lua",
+      "source": "BossMechanics.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/BossPresence.lua",
+      "source": "BossPresence.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/BossV02.lua",
+      "source": "BossV02.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/BossV02Audio.lua",
+      "source": "BossV02Audio.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/BossV02Frames.lua",
+      "source": "BossV02Frames.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/CircuitCombat.lua",
+      "source": "CircuitCombat.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/CircuitRoster.lua",
+      "source": "CircuitRoster.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/CombatInk.lua",
+      "source": "CombatInk.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/CombatView.lua",
+      "source": "CombatView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ComboAtlas.lua",
+      "source": "ComboAtlas.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ComboCast.lua",
+      "source": "ComboCast.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ComboMedia.lua",
+      "source": "ComboMedia.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ComboTracks.lua",
+      "source": "ComboTracks.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ComboV02.lua",
+      "source": "ComboV02.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/CommerceCatalog.lua",
+      "source": "CommerceCatalog.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/CommerceRules.lua",
+      "source": "CommerceRules.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/CommerceServer.lua",
+      "source": "CommerceServer.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/CommerceView.lua",
+      "source": "CommerceView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/CrestsMenus.lua",
+      "source": "CrestsMenus.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/CrownDuoFX.lua",
+      "source": "CrownDuoFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/CrownV02.lua",
+      "source": "CrownV02.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/CrownV02Audio.lua",
+      "source": "CrownV02Audio.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/CrownV02Frames.lua",
+      "source": "CrownV02Frames.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/DirectTrade.lua",
+      "source": "DirectTrade.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/DivineLustre.lua",
+      "source": "DivineLustre.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/DivineReveal.lua",
+      "source": "DivineReveal.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/DivineSealNotice.lua",
+      "source": "DivineSealNotice.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/DivineView.lua",
+      "source": "DivineView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/DropPass.lua",
+      "source": "DropPass.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/DropRatesView.lua",
+      "source": "DropRatesView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/DuelRules.lua",
+      "source": "DuelRules.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/DuetImpact.lua",
+      "source": "DuetImpact.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/DungeonBoons.lua",
+      "source": "DungeonBoons.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/EclipseDuet.lua",
+      "source": "EclipseDuet.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/EclipsePet.lua",
+      "source": "EclipsePet.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/EggHatch.lua",
+      "source": "EggHatch.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ElementDomains.lua",
+      "source": "ElementDomains.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ElementRepeat.lua",
+      "source": "ElementRepeat.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ElementRepeatUI.lua",
+      "source": "ElementRepeatUI.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/EncoreAtlas.lua",
+      "source": "EncoreAtlas.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/EncoreStage.lua",
+      "source": "EncoreStage.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/EncoreThrone.lua",
+      "source": "EncoreThrone.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/EncounterBalance.lua",
+      "source": "EncounterBalance.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ExpansionCombat.lua",
+      "source": "ExpansionCombat.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/FXEmissionFrames.lua",
+      "source": "FXEmissionFrames.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/FoodCrops.lua",
+      "source": "FoodCrops.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/FreyAssets.lua",
+      "source": "FreyAssets.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/FreyBasic.lua",
+      "source": "FreyBasic.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/FreyCombat.lua",
+      "source": "FreyCombat.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/FreyRoster.lua",
+      "source": "FreyRoster.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/FreySpells.lua",
+      "source": "FreySpells.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/FreyUltimateAtlas.lua",
+      "source": "FreyUltimateAtlas.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/FreyUltimateV02.lua",
+      "source": "FreyUltimateV02.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/FriendMenus.lua",
+      "source": "FriendMenus.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/FriendPlay.lua",
+      "source": "FriendPlay.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GameAudio.lua",
+      "source": "GameAudio(2).lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GameClient.lua",
+      "source": "GameClient.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GameData.lua",
+      "source": "GameData.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GameMusic.lua",
+      "source": "GameMusic.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GateV02.lua",
+      "source": "GateV02.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GateV02Audio.lua",
+      "source": "GateV02Audio.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GateV02Frames.lua",
+      "source": "GateV02Frames.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/Gear549.lua",
+      "source": "Gear549.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GearCrops.lua",
+      "source": "GearCrops.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GearDropView.lua",
+      "source": "GearDropView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GearSignatures.lua",
+      "source": "GearSignatures.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GearStorageView.lua",
+      "source": "GearStorageView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GearTraits.lua",
+      "source": "GearTraits.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GemCredit.lua",
+      "source": "GemCredit.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GemOwnership.lua",
+      "source": "GemOwnership.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GemPreview.lua",
+      "source": "GemPreview.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GiftDelivery.lua",
+      "source": "GiftDelivery.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GlobalRanks.lua",
+      "source": "GlobalRanks.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GrowthMenus.lua",
+      "source": "GrowthMenus.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GuildCrops.lua",
+      "source": "GuildCrops.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GuildExpeditionView.lua",
+      "source": "GuildExpeditionView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GuildExpeditions.lua",
+      "source": "GuildExpeditions.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GuildStyle.lua",
+      "source": "GuildStyle.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GuildTreasury.lua",
+      "source": "GuildTreasury.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GuildUltimateFrames.lua",
+      "source": "GuildUltimateFrames.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GuildUltimateV02.lua",
+      "source": "GuildUltimateV02.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GuildVarkuun.lua",
+      "source": "GuildVarkuun.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GuildVarkuunFX.lua",
+      "source": "GuildVarkuunFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/GuildView.lua",
+      "source": "GuildView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HanIslatActor.lua",
+      "source": "HanIslatActor.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HanIslatAssets.lua",
+      "source": "HanIslatAssets.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HanIslatAudio.lua",
+      "source": "HanIslatAudio.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HanIslatCombat.lua",
+      "source": "HanIslatCombat.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HanIslatMotion.lua",
+      "source": "HanIslatMotion.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HanIslatRoster.lua",
+      "source": "HanIslatRoster.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HanIslatSpells.lua",
+      "source": "HanIslatSpells.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HandSocketFrames.lua",
+      "source": "HandSocketFrames.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HighArts.lua",
+      "source": "HighArts.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HubView.lua",
+      "source": "HubView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HudLanguage.lua",
+      "source": "HudLanguage.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HudToasts.lua",
+      "source": "HudToasts.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HudTypography.lua",
+      "source": "HudTypography.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HunterDrag.lua",
+      "source": "HunterDrag.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HunterDuoArt.lua",
+      "source": "HunterDuoArt.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HunterDuoFrames.lua",
+      "source": "HunterDuoFrames.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HunterExpansion30.lua",
+      "source": "HunterExpansion30.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HunterExpansionCombat.lua",
+      "source": "HunterExpansionCombat.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HunterPassiveGuide.lua",
+      "source": "HunterPassiveGuide.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HunterPassiveView.lua",
+      "source": "HunterPassiveView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HunterRules.lua",
+      "source": "HunterRules.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HunterSkillAudio.lua",
+      "source": "HunterSkillAudio.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HunterSkillBank.lua",
+      "source": "HunterSkillBank.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/Hunters546.lua",
+      "source": "Hunters546.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/HuntersView.lua",
+      "source": "HuntersView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/IdleNotice.lua",
+      "source": "IdleNotice.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ImageStream.lua",
+      "source": "ImageStream.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/InventoryLanguage.lua",
+      "source": "InventoryLanguage.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/InventoryView.lua",
+      "source": "InventoryView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ItemTile550.lua",
+      "source": "ItemTile550.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/JinhyeokActor.lua",
+      "source": "JinhyeokActor.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/JinhyeokAssets.lua",
+      "source": "JinhyeokAssets.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/JinhyeokAudio.lua",
+      "source": "JinhyeokAudio.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/JinhyeokCombat.lua",
+      "source": "JinhyeokCombat.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/JinhyeokMotion.lua",
+      "source": "JinhyeokMotion.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/JinhyeokRoster.lua",
+      "source": "JinhyeokRoster.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/JinhyeokSpells.lua",
+      "source": "JinhyeokSpells.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/KangWooAssets.lua",
+      "source": "KangWooAssets.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/KangWooCombat.lua",
+      "source": "KangWooCombat.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/KangWooFrames.lua",
+      "source": "KangWooFrames.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/KangWooRoster.lua",
+      "source": "KangWooRoster.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/KangWooSpells.lua",
+      "source": "KangWooSpells.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/LegacyCombat.lua",
+      "source": "LegacyCombat.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/LegacyKits.lua",
+      "source": "LegacyKits.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/LegacyPassives.lua",
+      "source": "LegacyPassives.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/LegendArts.lua",
+      "source": "LegendArts.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/LootNotices.lua",
+      "source": "LootNotices.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/LuckyShop.lua",
+      "source": "LuckyShop.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/LuckySummon.lua",
+      "source": "LuckySummon.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/MarketItems.lua",
+      "source": "MarketItems.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/MenuKit.lua",
+      "source": "MenuKit.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/MenuPalette.lua",
+      "source": "MenuPalette.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/MidnightSoundBank.lua",
+      "source": "MidnightSoundBank.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/MobileEquipment.lua",
+      "source": "MobileEquipment.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/MobileHUD.lua",
+      "source": "MobileHUD.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/MobileHunterView.lua",
+      "source": "MobileHunterView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/MobileMenus.lua",
+      "source": "MobileMenus.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/MobileSummon.lua",
+      "source": "MobileSummon.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/MobileUtilities.lua",
+      "source": "MobileUtilities.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ModeGemReward.lua",
+      "source": "ModeGemReward.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ModeLoot.lua",
+      "source": "ModeLoot.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ModeSelectView.lua",
+      "source": "ModeSelectView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ModeUltimateAssets.lua",
+      "source": "ModeUltimateAssets.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ModeUltimateFrames1.lua",
+      "source": "ModeUltimateFrames1.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ModeUltimateFrames2.lua",
+      "source": "ModeUltimateFrames2.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ModeUltimateFrames3.lua",
+      "source": "ModeUltimateFrames3.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ModeUltimateFrames4.lua",
+      "source": "ModeUltimateFrames4.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ModeUltimateFrames5.lua",
+      "source": "ModeUltimateFrames5.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ModeUltimateFrames6.lua",
+      "source": "ModeUltimateFrames6.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ModeUltimateFrames7.lua",
+      "source": "ModeUltimateFrames7.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ModeUltimateFrames8.lua",
+      "source": "ModeUltimateFrames8.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ModeUltimateRules.lua",
+      "source": "ModeUltimateRules.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ModeUltimateV02.lua",
+      "source": "ModeUltimateV02.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/MoriFXFrames.lua",
+      "source": "MoriFXFrames.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/MoriHeaven.lua",
+      "source": "MoriHeaven.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/MusicCatalog.lua",
+      "source": "MusicCatalog.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/NYLastHour/Catalog.lua",
+      "source": "Catalog.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/NYLastHour/CombatFX.lua",
+      "source": "CombatFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/NYLastHour/Config.lua",
+      "source": "Config(2).lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/NYLastHour/DialRules.lua",
+      "source": "DialRules.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/NYLastHour/DialUI.lua",
+      "source": "DialUI.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/NYLastHour/Encounter.lua",
+      "source": "Encounter.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/NYLastHour/Fireworks.lua",
+      "source": "Fireworks.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/NYLastHour/Install.lua",
+      "source": "Install.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/NYLastHour/Media.lua",
+      "source": "Media.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/NYLastHour/MeridianFX.lua",
+      "source": "MeridianFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/NYLastHour/Rewards.lua",
+      "source": "Rewards.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/NYLastHour/Session.lua",
+      "source": "Session.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/NYLastHour/TeamUps.lua",
+      "source": "TeamUps(2).lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/NYLastHour/TradePolicy.lua",
+      "source": "TradePolicy.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/NYMenu.lua",
+      "source": "NYMenu.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/NiflheimRates.lua",
+      "source": "NiflheimRates.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/OfferPreview.lua",
+      "source": "OfferPreview.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/OnboardingView.lua",
+      "source": "OnboardingView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/OniAllies.lua",
+      "source": "OniAllies.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/OniAssets.lua",
+      "source": "OniAssets.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/OniField.lua",
+      "source": "OniField.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/OniPoses.lua",
+      "source": "OniPoses.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/OriginalFXFrames.lua",
+      "source": "OriginalFXFrames.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/OriginalMonarchFrames.lua",
+      "source": "OriginalMonarchFrames.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/OriginalVFX.lua",
+      "source": "OriginalVFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/PageHold.lua",
+      "source": "PageHold.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/PetForms.lua",
+      "source": "PetForms.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/PetSkinView.lua",
+      "source": "PetSkinView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/PetSkins.lua",
+      "source": "PetSkins.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/PetStarSwap.lua",
+      "source": "PetStarSwap.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/PetsMenus.lua",
+      "source": "PetsMenus.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/PixelWindowFrame.lua",
+      "source": "PixelWindowFrame.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/PlayMenus.lua",
+      "source": "PlayMenus.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/PlaySelection.lua",
+      "source": "PlaySelection.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/PortraitFrames.lua",
+      "source": "PortraitFrames.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/PrestigeFX.lua",
+      "source": "PrestigeFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/PrestigeSoundCatalog.lua",
+      "source": "PrestigeSoundCatalog.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ProfileStream.lua",
+      "source": "ProfileStream.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/Progression.lua",
+      "source": "Progression.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RaidCombat.lua",
+      "source": "RaidCombat.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RaidMenus.lua",
+      "source": "RaidMenus.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RaidOmenFX.lua",
+      "source": "RaidOmenFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RaidParties.lua",
+      "source": "RaidParties.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RaidRules.lua",
+      "source": "RaidRules.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RaidSelection.lua",
+      "source": "RaidSelection.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RaidWeaponSockets.lua",
+      "source": "RaidWeaponSockets.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RarityDepth.lua",
+      "source": "RarityDepth.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ReferenceMenus.lua",
+      "source": "ReferenceMenus.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ReleaseClock.lua",
+      "source": "ReleaseClock.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ResonanceBank.lua",
+      "source": "ResonanceBank.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ResonanceFX.lua",
+      "source": "ResonanceFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RestartBridge.lua",
+      "source": "RestartBridge.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RestartNotice.lua",
+      "source": "RestartNotice.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RewardsMenus.lua",
+      "source": "RewardsMenus.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RiftUltimateFrames.lua",
+      "source": "RiftUltimateFrames.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RiftUltimateV02.lua",
+      "source": "RiftUltimateV02.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RiftV02.lua",
+      "source": "RiftV02.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RiftV02Audio.lua",
+      "source": "RiftV02Audio.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RiftV02Frames.lua",
+      "source": "RiftV02Frames.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RobuxShopMenus.lua",
+      "source": "RobuxShopMenus.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RoseArt.lua",
+      "source": "RoseArt.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RoseAura.lua",
+      "source": "RoseAura.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RoseFX.lua",
+      "source": "RoseFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RoseFrames.lua",
+      "source": "RoseFrames.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RosterEightVisuals.lua",
+      "source": "RosterEightVisuals.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RosterExpansion.lua",
+      "source": "RosterExpansion.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RosterFX.lua",
+      "source": "RosterFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RosterFXFrames.lua",
+      "source": "RosterFXFrames.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RushCombat.lua",
+      "source": "RushCombat.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RushMenus.lua",
+      "source": "RushMenus.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RushRules.lua",
+      "source": "RushRules.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/RushSelection.lua",
+      "source": "RushSelection.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SatanAtlas.lua",
+      "source": "SatanAtlas.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SatanFX.lua",
+      "source": "SatanFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SceneTransition.lua",
+      "source": "SceneTransition.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SeasonArt.lua",
+      "source": "SeasonArt.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SecretCrestReveal.lua",
+      "source": "SecretCrestReveal.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SecretTrialView.lua",
+      "source": "SecretTrialView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SeraArt.lua",
+      "source": "SeraArt.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SeraDuets.lua",
+      "source": "SeraDuets.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SeraRoster.lua",
+      "source": "SeraRoster.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SheetQueue.lua",
+      "source": "SheetQueue.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ShinsuKarateFX.lua",
+      "source": "ShinsuKarateFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ShopCrops.lua",
+      "source": "ShopCrops.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ShopMenus.lua",
+      "source": "ShopMenus.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SkillSockets.lua",
+      "source": "SkillSockets.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SlayerTeamFX.lua",
+      "source": "SlayerTeamFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SmithMenus.lua",
+      "source": "SmithMenus.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SocialMenus.lua",
+      "source": "SocialMenus.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SoundCues.lua",
+      "source": "SoundCues(2).lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SpriteAtlas.lua",
+      "source": "SpriteAtlas.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SpriteCrops.lua",
+      "source": "SpriteCrops.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/StarCrops.lua",
+      "source": "StarCrops.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/StatCrops.lua",
+      "source": "StatCrops.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/StatusCrops.lua",
+      "source": "StatusCrops.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/StoreScope.lua",
+      "source": "StoreScope.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/StoryArtData.lua",
+      "source": "StoryArtData.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/StoryAtlas.lua",
+      "source": "StoryAtlas.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/StoryGearPassives.lua",
+      "source": "StoryGearPassives.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/StoryLocations.lua",
+      "source": "StoryLocations.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/StoryRules.lua",
+      "source": "StoryRules.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/StoryView.lua",
+      "source": "StoryView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/StudioRaidPreview.lua",
+      "source": "StudioRaidPreview.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/StudioRarityPreview.lua",
+      "source": "StudioRarityPreview.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SummonMenus.lua",
+      "source": "SummonMenus.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/SummonSpectacle.lua",
+      "source": "SummonSpectacle.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/TeamUps.lua",
+      "source": "TeamUps.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/TeamUpsView.lua",
+      "source": "TeamUpsView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ThaiLocalization.lua",
+      "source": "ThaiLocalization.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ThaiMessages.lua",
+      "source": "ThaiMessages.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/TowerDuet.lua",
+      "source": "TowerDuet.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/TradeMenus.lua",
+      "source": "TradeMenus.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/TutorialRules.lua",
+      "source": "TutorialRules.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/TutorialView.lua",
+      "source": "TutorialView.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Actions.lua",
+      "source": "UD1Actions.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Art.lua",
+      "source": "UD1Art.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Atlas1.lua",
+      "source": "UD1Atlas1.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Atlas2.lua",
+      "source": "UD1Atlas2.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Atlas3.lua",
+      "source": "UD1Atlas3.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Choreography.lua",
+      "source": "UD1Choreography.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Combinations.lua",
+      "source": "UD1Combinations.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1ComboBook.lua",
+      "source": "UD1ComboBook.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1ComboEngine.lua",
+      "source": "UD1ComboEngine.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1ComboPixels.lua",
+      "source": "UD1ComboPixels.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1ComboPreview.lua",
+      "source": "UD1ComboPreview.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1ComboSignature.lua",
+      "source": "UD1ComboSignature.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1DungeonParty.lua",
+      "source": "UD1DungeonParty.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1DungeonRepeat.lua",
+      "source": "UD1DungeonRepeat.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Eggs.lua",
+      "source": "UD1Eggs.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Equipment.lua",
+      "source": "UD1Equipment.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1GearEffects.lua",
+      "source": "UD1GearEffects.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Greed.lua",
+      "source": "UD1Greed.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1GreedAtlas.lua",
+      "source": "UD1GreedAtlas.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1GreedPreview.lua",
+      "source": "UD1GreedPreview.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1InventoryArt.lua",
+      "source": "UD1InventoryArt.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1JadeAtlas.lua",
+      "source": "UD1JadeAtlas.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Locale.lua",
+      "source": "UD1Locale.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Main.lua",
+      "source": "UD1Main.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Mythic.lua",
+      "source": "UD1Mythic.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Mythic10.lua",
+      "source": "UD1Mythic10.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Mythic6.lua",
+      "source": "UD1Mythic6.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Mythic7.lua",
+      "source": "UD1Mythic7.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Mythic8.lua",
+      "source": "UD1Mythic8.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Mythic9.lua",
+      "source": "UD1Mythic9.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1MythicPreview.lua",
+      "source": "UD1MythicPreview.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Passives.lua",
+      "source": "UD1Passives.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1RiftData.lua",
+      "source": "UD1RiftData.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1RiftFrames.lua",
+      "source": "UD1RiftFrames.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1RiftLink.lua",
+      "source": "UD1RiftLink.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1RiftMotion.lua",
+      "source": "UD1RiftMotion.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1RiftParty.lua",
+      "source": "UD1RiftParty.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1RiftPetFX.lua",
+      "source": "UD1RiftPetFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1RiftSound.lua",
+      "source": "UD1RiftSound.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Roster.lua",
+      "source": "UD1Roster.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1SolarAtlas.lua",
+      "source": "UD1SolarAtlas.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Soul.lua",
+      "source": "UD1Soul.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1SoulPreview.lua",
+      "source": "UD1SoulPreview.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1TeamMenu.lua",
+      "source": "UD1TeamMenu.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Tide.lua",
+      "source": "UD1Tide.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1TideAtlas.lua",
+      "source": "UD1TideAtlas.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1TidePreview.lua",
+      "source": "UD1TidePreview.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1TideV08.lua",
+      "source": "UD1TideV08.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1Trial.lua",
+      "source": "UD1Trial.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1TrialMenu.lua",
+      "source": "UD1TrialMenu.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1TrialPet.lua",
+      "source": "UD1TrialPet.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1TrialStore.lua",
+      "source": "UD1TrialStore.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1V01Preview.lua",
+      "source": "UD1V01Preview.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1V01_11.lua",
+      "source": "UD1V01_11.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1V01_12.lua",
+      "source": "UD1V01_12.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1V01_13.lua",
+      "source": "UD1V01_13.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1V01_14.lua",
+      "source": "UD1V01_14.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1V01_15.lua",
+      "source": "UD1V01_15.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1V01_16.lua",
+      "source": "UD1V01_16.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1V01_17.lua",
+      "source": "UD1V01_17.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1V01_18.lua",
+      "source": "UD1V01_18.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1V01_19.lua",
+      "source": "UD1V01_19.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1V01_20.lua",
+      "source": "UD1V01_20.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UD1V01_21.lua",
+      "source": "UD1V01_21.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UPD2Passives.lua",
+      "source": "UPD2Passives.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UltimateCrescendo.lua",
+      "source": "UltimateCrescendo.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UltimateSoundCatalog.lua",
+      "source": "UltimateSoundCatalog.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UltimateStance.lua",
+      "source": "UltimateStance.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UrekSource.lua",
+      "source": "UrekSource.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/UtilityMenus.lua",
+      "source": "UtilityMenus.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ValorAura.lua",
+      "source": "ValorAura.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ValorFX.lua",
+      "source": "ValorFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ValorFrames.lua",
+      "source": "ValorFrames.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/VorakhFX.lua",
+      "source": "VorakhFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/VorakhGear.lua",
+      "source": "VorakhGear.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/VorakhMedia.lua",
+      "source": "VorakhMedia.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/W3Atlas1.lua",
+      "source": "W3Atlas1.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/W3Atlas2.lua",
+      "source": "W3Atlas2.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/W3Atlas3.lua",
+      "source": "W3Atlas3.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/W3Media.lua",
+      "source": "W3Media.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/W3StoryText.lua",
+      "source": "W3StoryText.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/Widgets.lua",
+      "source": "Widgets.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/WinterCatalog.lua",
+      "source": "WinterCatalog.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/WinterCombat.lua",
+      "source": "WinterCombat.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/WinterMenu.lua",
+      "source": "WinterMenu.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/WinterPaint.lua",
+      "source": "WinterPaint.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/WinterService.lua",
+      "source": "WinterService.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/WinterSignal.lua",
+      "source": "WinterSignal.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/WinterState.lua",
+      "source": "WinterState.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/WinterStyle.lua",
+      "source": "WinterStyle.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/WinterTicket.lua",
+      "source": "WinterTicket.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/World3Encounters.lua",
+      "source": "World3Encounters.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/World3Gear.lua",
+      "source": "World3Gear.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/WorldBook.lua",
+      "source": "WorldBook.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/WorldEvent.lua",
+      "source": "WorldEvent.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/WorldEventServer.lua",
+      "source": "WorldEventServer.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/WorldFX.lua",
+      "source": "WorldFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/WorldGear.lua",
+      "source": "WorldGear.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/WorldMedia.lua",
+      "source": "WorldMedia.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/WyrmStarfallFX.lua",
+      "source": "WyrmStarfallFX.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/YurnetSidActor.lua",
+      "source": "YurnetSidActor.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/YurnetSidAssets.lua",
+      "source": "YurnetSidAssets.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/YurnetSidAudio.lua",
+      "source": "YurnetSidAudio.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/YurnetSidCombat.lua",
+      "source": "YurnetSidCombat.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/YurnetSidMotion.lua",
+      "source": "YurnetSidMotion.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/YurnetSidRoster.lua",
+      "source": "YurnetSidRoster.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/YurnetSidSpells.lua",
+      "source": "YurnetSidSpells.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ZephyrAtlas.lua",
+      "source": "ZephyrAtlas.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ZephyrCombat.lua",
+      "source": "ZephyrCombat.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ZephyrFlight.lua",
+      "source": "ZephyrFlight.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ZephyrPunch.lua",
+      "source": "ZephyrPunch.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ZephyrPunchArt.lua",
+      "source": "ZephyrPunchArt.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ZephyrRoster.lua",
+      "source": "ZephyrRoster.lua",
+      "copies": 1
+    },
+    {
+      "path": "src/ReplicatedStorage/ManhwaPixel/ZephyrSpine.lua",
+      "source": "ZephyrSpine.lua",
+      "copies": 1
+    }
+  ],
+  "deduplicated_identical_files": [
+    {
+      "target": "src/Players/LocalPlayer/PlayerScripts/RbxCharacterSounds/AtomicBinding.lua",
+      "drive_names": [
+        "AtomicBinding.lua",
+        "AtomicBinding [Drive copy 2].lua"
+      ],
+      "sha256": "3df5b7553f31b76f48f6e3d17a53b20b20a8fc93aac9758b91270acf62d672df"
+    },
+    {
+      "target": "src/ReplicatedStorage/ManhwaPixel/AppearanceCatalog.lua",
+      "drive_names": [
+        "AppearanceCatalog.lua",
+        "AppearanceCatalog [Drive copy 2].lua"
+      ],
+      "sha256": "1b33bed3a9f9a42108986fcbc05d670489aa3dd66468317cdc6e549ccbc80024"
+    },
+    {
+      "target": "src/ReplicatedStorage/ManhwaPixel/AscentFX.lua",
+      "drive_names": [
+        "AscentFX.lua",
+        "AscentFX [Drive copy 2].lua"
+      ],
+      "sha256": "57f4448036035f109bf2e19b183a3125879d61c776b79b16d419f0c436d68d0c"
+    },
+    {
+      "target": "src/ReplicatedStorage/ManhwaPixel/AscentFrames.lua",
+      "drive_names": [
+        "AscentFrames.lua",
+        "AscentFrames [Drive copy 2].lua"
+      ],
+      "sha256": "22973484a955b46cf1d88403eef63046c977144de4059a2fa3231ede91fd2767"
+    },
+    {
+      "target": "src/ReplicatedStorage/ManhwaPixel/AuctionBook.lua",
+      "drive_names": [
+        "AuctionBook.lua",
+        "AuctionBook [Drive copy 2].lua"
+      ],
+      "sha256": "b293a32a9251526d44c578007e5209c0cc71b7c6a8d42d95375709a238c9801d"
+    },
+    {
+      "target": "src/ReplicatedStorage/ManhwaPixel/AuctionMenus.lua",
+      "drive_names": [
+        "AuctionMenus.lua",
+        "AuctionMenus [Drive copy 2].lua"
+      ],
+      "sha256": "d8e16d259c02c58bfe24bf22ef263efeab854efc9a3791aafd70522cc486934c"
+    },
+    {
+      "target": "src/ReplicatedStorage/ManhwaPixel/AuctionServer.lua",
+      "drive_names": [
+        "AuctionServer.lua",
+        "AuctionServer [Drive copy 2].lua"
+      ],
+      "sha256": "1a3451362276256328a558656eb1ab9caba6b26c0305a56be9889d01ccff3154"
+    },
+    {
+      "target": "src/ReplicatedStorage/ManhwaPixel/AuthoredFX.lua",
+      "drive_names": [
+        "AuthoredFX.lua",
+        "AuthoredFX [Drive copy 2].lua"
+      ],
+      "sha256": "70bb27037a2df734831a657ce209b9db1c70a6c8d9c7013962b98267d45ff4b7"
+    },
+    {
+      "target": "src/ReplicatedStorage/ManhwaPixel/AutoGear.lua",
+      "drive_names": [
+        "AutoGear.lua",
+        "AutoGear [Drive copy 2].lua"
+      ],
+      "sha256": "b902a99f2fb44bf364499917b41e0d32087081ed93a7762aeb20899009f20b6b"
+    },
+    {
+      "target": "src/ReplicatedStorage/ManhwaPixel/AutoSalvageView.lua",
+      "drive_names": [
+        "AutoSalvageView.lua",
+        "AutoSalvageView [Drive copy 2].lua"
+      ],
+      "sha256": "0e3517f36846af03dcf950329cf9dbdcdee302671aee4fda1256e4257239be72"
+    },
+    {
+      "target": "src/ReplicatedStorage/ManhwaPixel/AwakeCastFX.lua",
+      "drive_names": [
+        "AwakeCastFX.lua",
+        "AwakeCastFX [Drive copy 2].lua"
+      ],
+      "sha256": "be9c4fc12ca12eb80b322a9a45c2d4b5dd0606d3367efe498d57805318bd390e"
+    },
+    {
+      "target": "src/ReplicatedStorage/ManhwaPixel/AwakeField.lua",
+      "drive_names": [
+        "AwakeField.lua",
+        "AwakeField [Drive copy 2].lua"
+      ],
+      "sha256": "2dff639e3cc14095e586bb0aa48a1561a02a9b340706389fd03bdb5331b36408"
+    },
+    {
+      "target": "src/ReplicatedStorage/ManhwaPixel/AwakeFieldFrames.lua",
+      "drive_names": [
+        "AwakeFieldFrames.lua",
+        "AwakeFieldFrames [Drive copy 2].lua"
+      ],
+      "sha256": "179fc9b7ae8e814c36b2738699d93704450353b48d12af0bd5c826f8ff7dac4b"
+    },
+    {
+      "target": "src/ReplicatedStorage/ManhwaPixel/AwakeFinisherArt.lua",
+      "drive_names": [
+        "AwakeFinisherArt.lua",
+        "AwakeFinisherArt [Drive copy 2].lua"
+      ],
+      "sha256": "516591969054b11025e70b56f1c3818b734010f036a96536c385acae3e7549a7"
+    },
+    {
+      "target": "src/ReplicatedStorage/ManhwaPixel/AwakenReveal.lua",
+      "drive_names": [
+        "AwakenReveal.lua",
+        "AwakenReveal [Drive copy 2].lua"
+      ],
+      "sha256": "7b05ea35d139fe93d92f6edd68dc8fee302cc3b1cb767eeeb44f9f6d8c394160"
+    }
+  ],
+  "conflicts": [],
+  "excluded": [
+    "Explorer.txt (runtime player/session/profile dump)",
+    "AGENT.md (two-line export note)"
+  ]
+}

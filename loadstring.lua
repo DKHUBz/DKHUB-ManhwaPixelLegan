@@ -202,3 +202,22 @@ task.defer(function()
 	end
 	warn("[DKAuto] profile ยังไม่พร้อม -- พอโหลดเสร็จพิมพ์ _DKAutoHub:OpenAutoHub('Farm')")
 end)
+
+-- ===== เพิ่ม UI Auto Farm แบบเต็ม (DKHUB-UI) =====
+-- โหลดหน้าต่าง DKHUB ที่มีแท็บ Auto Farm / Automation / Setting
+-- เปิด/ย่อ/ขยาย/ปิดได้จากปุ่มมุมขวาบนของหน้าต่าง
+task.spawn(function()
+local ok, err = pcall(function()
+local src = game:HttpGet("https://raw.githubusercontent.com/DKHUBz/DKHUB-UI/main/AutoFarm.lua")
+local fn, loadErr = (loadstring or load)(src, "@DKAutoFarm")
+if not fn then
+error("loadstring AutoFarm failed: " .. tostring(loadErr))
+end
+fn()
+end)
+if ok then
+print("[DKAuto] AutoFarm UI loaded (DKHUB-UI)")
+else
+warn("[DKAuto] AutoFarm UI load failed: " .. tostring(err))
+end
+end)

@@ -360,6 +360,14 @@ function v_u_6.Attach(p66) -- name: Attach
 				v_u_5.line
 			},
 			{
+				"AutoHub",
+				"AUTO FARM",
+				"STORY / WORLD EVENT",
+				v_u_1.Assets.Glyphs,
+				3,
+				v_u_5.cyan
+			},
+			{
 				"Help",
 				"HELP",
 				"HOW TO PLAY",
@@ -367,70 +375,6 @@ function v_u_6.Attach(p66) -- name: Attach
 				7,
 				v_u_5.blue
 			},
-			{
-				"Rankings",
-				"LEADERBOARDS",
-				"GLOBAL TOP 30",
-				v_u_1.Assets.Glyphs,
-				6,
-				v_u_5.gold
-			},
-			{
-				"Crests",
-				"CRESTS",
-				"ROLL OR EQUIP",
-				v_u_1.Assets.Glyphs,
-				5,
-				v_u_5.purple
-			},
-			{
-				"Bonds",
-				"BONDS",
-				"HUNTER BONDS",
-				v_u_1.Assets.Glyphs,
-				3,
-				v_u_5.cyan
-			},
-			{
-				"Smith",
-				"BLACKSMITH",
-				"CRAFT & REFORGE",
-				v_u_1.Assets.Icons,
-				2,
-				v_u_5.orange
-			},
-			{
-				"Kitchen",
-				"KITCHEN",
-				"MEAL BUFFS",
-				v_u_1.Assets.Food,
-				2,
-				v_u_5.green
-			},
-			{
-				"Trade",
-				"TRADE",
-				"TRADE ITEMS",
-				"swap",
-				0,
-				v_u_5.cyan
-			},
-			{
-				"Auction",
-				"AUCTION HOUSE",
-				"LV 50 / GEMS",
-				"stall",
-				0,
-				v_u_5.gold
-			},
-			{
-				"Guild",
-				"GUILD",
-				"WEEKLY GUILD QUESTS",
-				v_u_1.Assets.Icons,
-				4,
-				v_u_5.green
-			}
 		}
 		local v_u_70 = {
 			["Rewards"] = "rewards",
@@ -464,9 +408,112 @@ function v_u_6.Attach(p66) -- name: Attach
 			v81.ZIndex = v82.ZIndex + 10
 			v_u_7(v82, "MoreTitle", v_u_75[2], 8, 97, 186, 36, 23, v_u_5.silver, Enum.TextXAlignment.Center)
 			v_u_7(v82, "MoreDescription", v_u_75[3], 8, 139, 186, 38, 17, v_u_5.muted, Enum.TextXAlignment.Center)
-		end, "nextFrame", nil, 2)
-	end
-	function p66.Settings(p_u_84, p85) -- name: Settings
+			end, "nextFrame", nil, 2)
+		end
+		function p66.AutoHub(p_u_84, p85) -- name: AutoHub
+			-- Auto Farm and World Event controls, using existing server-validated settings.
+			if not p_u_84.p then
+				return
+			end
+			local v_u_86 = p85 or p_u_84.autoHubTab or "Farm"
+			if v_u_86 ~= "Farm" and v_u_86 ~= "Event" then
+				v_u_86 = "Farm"
+			end
+			p_u_84.autoHubTab = v_u_86
+			local v_u_88 = v_u_3.Page(p_u_84, v_u_86 == "Farm" and "AUTO FARM" or "AUTO EVENT", 970, 534, function()
+				-- upvalues: (copy) p_u_84
+				p_u_84:More()
+			end)
+			p_u_84.modalPage = "auto_hub"
+			for v89, v_u_90 in ipairs({ "Farm", "Event" }) do
+				v_u_8(v_u_88, "AutoHubTab_" .. v_u_90, string.upper(v_u_90), 22, 60 + (v89 - 1) * 54, 186, 44, function()
+					-- upvalues: (copy) p_u_84, (copy) v_u_90
+					p_u_84:AutoHub(v_u_90)
+				end, v_u_90 == v_u_86 and v_u_5.cyan or v_u_5.line, 17)
+			end
+			local v_u_91 = v_u_9(v_u_88, "AutoFarmContent", 222, 60, 724, 442, v_u_5.line)
+			v_u_7(v_u_91, "AutoFarmHeading", v_u_86 == "Farm" and "AUTO FARM" or "AUTO EVENT", 14, 4, 690, 34, 24, v_u_5.cyan)
+			local v_u_92 = v_u_2.Scroll(v_u_91, 8, 46, 696, 380, 480)
+			v_u_92.Name = "AutoFarmRows"
+			v_u_92.ScrollBarThickness = 7
+			v_u_92.ScrollBarImageColor3 = v_u_5.cyan
+			local function v_u_97(p93, p94, p95, p96)
+				local v97 = v_u_9(v_u_92, "AutoInfo_" .. p94, 5, p93, 674, 66, v_u_5.line)
+				v_u_7(v97, "AutoInfoTitle_" .. p94, p95, 12, 3, 648, 24, 18, v_u_5.silver)
+				v_u_7(v97, "AutoInfoDescription_" .. p94, p96, 12, 29, 648, 31, 14, v_u_5.muted)
+				return v97
+			end
+			local function v_u_100(p98, p99, p_u_100, p_u_101, p_u_102)
+				v_u_8(v_u_92, p99, p_u_100, 12, p98, 650, 48, p_u_101, p_u_102 or v_u_5.blue, 17)
+			end
+			local function v_u_106(p103, p104, p105, p_u_106)
+				local v108 = p_u_84.p.settings[p104] == true
+				local v110 = v_u_9(v_u_92, "AutoSetting_" .. p104, 5, p103, 674, 60, v_u_5.line)
+				v_u_7(v110, "AutoSettingName_" .. p104, p105, 12, 2, 492, 24, 17, v_u_5.silver)
+				v_u_7(v110, "AutoSettingDescription_" .. p104, p_u_106, 12, 28, 492, 27, 13, v_u_5.muted)
+				v_u_8(v110, "AutoSettingValue_" .. p104, v108 and "ON" or "OFF", 520, 8, 132, 44, function()
+					-- upvalues: (copy) p_u_84, (copy) p104, (copy) v108, (ref) v_u_3, (copy) v_u_92, (copy) v_u_86
+					p_u_84:Request("Setting", {
+						["key"] = p104,
+						["value"] = not v108
+					}, v_u_3.WhileVisible(p_u_84, v_u_92, function()
+						-- upvalues: (ref) p_u_84, (copy) v_u_86
+						p_u_84:AutoHub(v_u_86)
+					end))
+				end, v108 and v_u_5.green or v_u_5.line, 16)
+			end
+			if v_u_86 == "Farm" then
+				local v111 = p_u_84.storySelectedStage and ("SELECTED STORY STAGE: " .. tostring(p_u_84.storySelectedStage)) or "SELECT A STORY STAGE BEFORE STARTING"
+				v_u_97(2, "StoryStage", v111, "REPEAT runs the selected stage; NEXT advances after a win.")
+				for v112, v_u_113 in ipairs({ "off", "next", "repeat" }) do
+					local v114 = v_u_1.StoryAutoMode(p_u_84.p.settings) == v_u_113
+					v_u_8(v_u_92, "StoryAuto_" .. v_u_113, string.upper(v_u_113), 10 + (v112 - 1) * 218, 76, 210, 48, function()
+						-- upvalues: (copy) p_u_84, (copy) v_u_113, (ref) v_u_3, (copy) v_u_92
+						p_u_84:Request("Setting", {
+							["key"] = "storyAuto",
+							["value"] = v_u_113
+						}, v_u_3.WhileVisible(p_u_84, v_u_92, function()
+							p_u_84:AutoHub("Farm")
+						end))
+					end, v114 and (v_u_113 == "repeat" and v_u_5.purple or v_u_5.green) or v_u_5.line, 17)
+				end
+				v_u_100(132, "AutoSelectStory", "SELECT STORY STAGE", function()
+					p_u_84:Story(1, 1, nil, function()
+						p_u_84:AutoHub("Farm")
+					end)
+				end, v_u_5.gold)
+				v_u_106(190, "auto", "AUTO BATTLE", "Used by supported Story, Dungeon/Arena and World Event routes.")
+				v_u_100(256, "AutoSelectMode", "OPEN DUNGEON / ARENA SELECTOR", function()
+					p_u_84:Modes()
+				end, v_u_5.blue)
+				v_u_100(312, "AutoStopFarm", "STOP STORY / BATTLE AUTO", function()
+					if p_u_84.autoAdvance then
+						p_u_84.autoAdvance.finished = true
+					end
+					p_u_84:Request("Setting", {
+						["key"] = "auto",
+						["value"] = false
+					}, function()
+						p_u_84:Request("Setting", {
+							["key"] = "storyAuto",
+							["value"] = "off"
+						}, v_u_3.WhileVisible(p_u_84, v_u_92, function()
+							p_u_84:Toast("AUTO FARM STOPPED")
+							p_u_84:AutoHub("Farm")
+						end))
+					end)
+				end, v_u_5.red)
+			else
+				v_u_97(2, "WorldEventInfo", "WORLD BOSS AUTO REPEAT", "Use the game's existing repeat flow for the current World Event.")
+				v_u_106(76, "auto", "AUTO REPEAT WORLD EVENT", "Shared Auto setting; repeat occurs only through the existing World Boss result flow.")
+				v_u_100(146, "OpenWorldEvent", "OPEN WORLD BOSS EVENT", function()
+					p_u_84:WorldBoss()
+				end, v_u_5.gold)
+				v_u_97(204, "WorldEventLimit", "EVENT START IS GAME-CONTROLLED", "Open and start/join the World Boss manually; Auto can repeat only when the game offers replay.")
+			end
+		end
+
+		function p66.Settings(p_u_84, p85) -- name: Settings
 		-- upvalues: (ref) v_u_3, (ref) v_u_8, (ref) v_u_5, (ref) v_u_2, (ref) v_u_12, (ref) v_u_13, (ref) v_u_6, (ref) v_u_1, (ref) v_u_9, (ref) v_u_7
 		if p_u_84.p then
 			local v_u_86 = p85 or (p_u_84.settingsTab or "game")

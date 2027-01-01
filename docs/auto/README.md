@@ -1,21 +1,22 @@
-# Auto system categories
+# Auto Farm and Event
 
-This directory defines the intended categories for the game's Auto system. It is an organization/specification layer for the source snapshot; **these category tabs have not yet been integrated into the live in-game UI**.
+This source export now includes an in-game Auto page, following the dark card and category-navigation direction of `DKHUBz/DKHUB-UI` while using the game's existing UI components and server-validated settings.
 
-| Category | Scope | Current source status |
-|---|---|---|
-| Main | Global Auto status, master switch, start/stop all | Existing battle/mode controls are distributed across client modules; a unified hub is a proposed addition. |
-| Farm | Repeated gameplay loops and reward collection | Story `OFF / NEXT / REPEAT` and several mode auto-routes already exist. |
-| Automation | Event-triggered rules and safeguards | Existing mode routing exists; a configurable rule engine is a proposed addition. |
-| Webhook | Server-side event notifications | No configurable webhook implementation was identified in the source snapshot. |
-| Settings | Per-category controls, limits, stop conditions | Existing settings cover Auto Battle, Story Auto, AFK and summon behavior; unified limits are proposed. |
+## Auto Farm
 
-## Design principles
+- Select a Story stage, then choose `OFF`, `NEXT`, or `REPEAT`. `REPEAT` replays the selected Story stage after a successful run; `NEXT` advances when the game provides a next stage.
+- Toggle the existing Auto Battle setting for supported Dungeon/Arena routes and battle automation.
+- Open the existing mode selector to choose what to farm. The Auto page does not select or start a paid/random purchase.
+- Use `STOP STORY / BATTLE AUTO` to turn off Auto Battle and Story Auto.
 
-- Keep reward, eligibility, and progression decisions on the server; the client may request an action but must not grant rewards.
-- Provide a visible master Stop control and per-category Stop control.
-- Default to bounded behavior: maximum run count, delay between runs, and stop-on-defeat for farming.
-- Keep webhook URLs/secrets server-only. Never store them in a LocalScript, replicated module, or committed source file.
-- Treat paid/random purchases separately from earned-currency Auto flows and require explicit user action for purchases.
+## Auto Event
 
-See [Main](main.md), [Farm](farm.md), [Automation](automation.md), [Webhook](webhook.md), and [Settings](settings.md).
+- Open the existing World Boss event panel.
+- Toggle the existing Auto setting for the game's supported World Boss replay flow. Event availability is controlled by the game; the player must open/start or join the event manually. The UI does not auto-join on a timer.
+
+## Scope and safety
+
+- Only existing client methods and setting keys are used; eligibility and rewards remain server-controlled.
+- Auto Summon, AFK automation, salvage, Webhooks, and other unrelated automation are intentionally outside this reduced scope.
+- No executor APIs, clipboard calls, webhook URL, or webhook secret are added to the game client.
+- This repository is a source export rather than a complete Roblox place, so runtime behavior still needs verification in the game's Roblox environment.
